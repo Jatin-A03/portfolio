@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-12T05:51:34.181Z",
+  "updatedAt": "2026-12-13T04:23:52.402Z",
   "username": "A_Jatin",
-  "ranking": 398203,
+  "ranking": 398401,
   "contestsGiven": 26,
   "highestRating": 1483.984263209231,
-  "totalSolved": 361,
+  "totalSolved": 364,
   "difficulty": {
-    "easy": 201,
-    "medium": 153,
+    "easy": 202,
+    "medium": 155,
     "hard": 7
   },
   "topics": [
     {
       "name": "Array",
-      "solved": 191
+      "solved": 192
     },
     {
       "name": "String",
@@ -21,7 +21,7 @@
     },
     {
       "name": "Math",
-      "solved": 66
+      "solved": 67
     },
     {
       "name": "Hash Table",
@@ -33,7 +33,7 @@
     },
     {
       "name": "Sorting",
-      "solved": 42
+      "solved": 43
     },
     {
       "name": "Dynamic Programming",
@@ -41,7 +41,7 @@
     },
     {
       "name": "Greedy",
-      "solved": 32
+      "solved": 33
     },
     {
       "name": "Matrix",
