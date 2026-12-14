@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-13T04:23:52.402Z",
+  "updatedAt": "2026-12-14T03:46:04.868Z",
   "username": "A_Jatin",
-  "ranking": 398401,
+  "ranking": 389858,
   "contestsGiven": 26,
   "highestRating": 1483.984263209231,
-  "totalSolved": 364,
+  "totalSolved": 368,
   "difficulty": {
-    "easy": 202,
-    "medium": 155,
+    "easy": 204,
+    "medium": 157,
     "hard": 7
   },
   "topics": [
     {
       "name": "Array",
-      "solved": 192
+      "solved": 195
     },
     {
       "name": "String",
-      "solved": 80
+      "solved": 81
     },
     {
       "name": "Math",
@@ -40,12 +40,12 @@
       "solved": 35
     },
     {
-      "name": "Greedy",
-      "solved": 33
+      "name": "Matrix",
+      "solved": 35
     },
     {
-      "name": "Matrix",
-      "solved": 32
+      "name": "Greedy",
+      "solved": 33
     },
     {
       "name": "Simulation",
