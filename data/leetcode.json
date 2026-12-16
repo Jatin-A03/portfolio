@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T05:56:00.043Z",
+  "updatedAt": "2026-12-16T21:02:46.403Z",
   "username": "A_Jatin",
-  "ranking": 386879,
+  "ranking": 380382,
   "contestsGiven": 26,
   "highestRating": 1483.984263209231,
-  "totalSolved": 372,
+  "totalSolved": 373,
   "difficulty": {
     "easy": 204,
-    "medium": 161,
+    "medium": 162,
     "hard": 7
   },
   "topics": [
