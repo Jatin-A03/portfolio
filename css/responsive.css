@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Responsive Stylesheet & Reduced Motion Preferences
+   ========================================================================== */
+
+/* ── Tablet & Small Laptops (<= 1024px) ──────────────────────────────────── */
+@media (max-width: 1024px) {
+  .projects-grid,
+  .achievements-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skill-card,
+  .skill-card:nth-child(n+4) {
+    grid-column: auto;
+  }
+
+  .skill-card:last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
+
+  .platform-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Mobile Navigation Breakpoint (<= 860px) ─────────────────────────────── */
+@media (max-width: 860px) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    z-index: 99;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1);
+    padding: var(--space-4) 1.25rem var(--space-5);
+    background-color: var(--bg-alt);
+    border-bottom: 1px solid var(--border-strong);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+      opacity var(--duration-fast) var(--ease),
+      transform var(--duration-fast) var(--ease),
+      visibility var(--duration-fast) var(--ease);
+  }
+
+  .nav-menu.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-link {
+    padding: 0.7rem 0.85rem;
+    font-size: 0.95rem;
+  }
+
+  .nav-link.is-active::after {
+    display: none;
+  }
+
+  .nav-link.is-active {
+    background-color: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .nav-link-cta {
+    margin-left: 0;
+    margin-top: var(--space-2);
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .hero-media {
+    order: -1;
+    justify-self: start;
+    max-width: 170px;
+  }
+
+  .about-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .hero-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ── Small Tablets & Large Phones (<= 640px) ─────────────────────────────── */
+@media (max-width: 640px) {
+  :root {
+    --space-9: 4rem;
+    --space-7: 2.25rem;
+  }
+
+  .header-inner {
+    width: calc(100% - 2rem);
+  }
+
+  .container {
+    width: calc(100% - 2rem);
+  }
+
+  .projects-grid,
+  .achievements-grid,
+  .skills-grid,
+  .stats-row,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .kv-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .platform-card,
+  .project-card,
+  .contact-form-card,
+  .focus-card,
+  .achievement-card,
+  .timeline-card {
+    padding: var(--space-5);
+  }
+
+  .contest-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.25rem var(--space-3);
+  }
+
+  .contest-rank {
+    grid-column: 1 / 2;
+    order: 3;
+  }
+
+  .contest-delta {
+    order: 2;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ── Reduced Motion Support ──────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

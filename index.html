@@ -3,334 +3,559 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jatin Kumar Agrawal</title>
-  <meta name="description" content="Portfolio of Jatin Kumar Agrawal — B.Tech CSE student at NIT Warangal." />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-  <link rel="stylesheet" href="styles.css" />
-  <script defer src="script.js"></script>
+  <title>Jatin Kumar Agrawal | Computer Science Undergraduate</title>
+  <meta
+    name="description"
+    content="Portfolio of Jatin Kumar Agrawal, B.Tech Computer Science and Engineering undergraduate at NIT Warangal. Projects, skills, education, competitive programming stats, and contact."
+  />
+  <meta name="author" content="Jatin Kumar Agrawal" />
+  <meta name="theme-color" content="#0b0d10" />
+  <link rel="canonical" href="https://jatinkumaragrawal.com.np/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jatinkumaragrawal.com.np/" />
+  <meta property="og:title" content="Jatin Kumar Agrawal | Computer Science Undergraduate" />
+  <meta
+    property="og:description"
+    content="B.Tech CSE undergraduate at NIT Warangal interested in software engineering, full-stack web development, DSA, and competitive programming."
+  />
+  <meta property="og:image" content="https://jatinkumaragrawal.com.np/assets/images/profile.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Jatin Kumar Agrawal | Computer Science Undergraduate" />
+  <meta
+    name="twitter:description"
+    content="Portfolio of Jatin Kumar Agrawal — NIT Warangal CSE undergraduate."
+  />
+  <meta name="twitter:image" content="https://jatinkumaragrawal.com.np/assets/images/profile.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+
+  <!-- App Script (ES Module) -->
+  <script type="module" src="./js/main.js"></script>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ── HEADER ─────────────────────────────────── -->
+  <!-- ── Header & Navigation ─────────────────────────────────────────── -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand">Jatin Kumar Agrawal</a>
-      <nav class="nav-menu">
-        <a href="contact.html" class="nav-contact-btn">Contact</a>
+      <a href="#home" class="brand" aria-label="Jatin Kumar Agrawal home">
+        <span class="brand-mark" aria-hidden="true">JA</span>
+        <span>Jatin Agrawal</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <svg viewBox="0 0 24 24" class="icon icon-md" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" aria-current="true">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#coding-profiles" class="nav-link">Coding Profiles</a>
+        <a href="#contact" class="nav-link nav-link-cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <!-- ── HERO ───────────────────────────────────── -->
-  <section class="hero" id="home">
-    <div class="container hero-grid">
-      <div class="hero-left">
-        <h1>Hi, I'm Jatin Kumar<br><span class="name-accent">Agrawal</span></h1>
-        <p class="hero-subtitle">Computer Science Undergraduate @ NIT Warangal</p>
-        <p class="hero-copy">
-          I build responsive web applications, solve algorithmic problems,
-          and enjoy learning modern technologies.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary" href="contact.html">Say Hello</a>
-          <a class="button secondary" href="#resume">Resume</a>
+  <main id="main-content">
+    <!-- ── Hero Section ────────────────────────────────────────────────── -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to Software Engineering Internships</span>
+            </p>
+
+            <h1 class="hero-title">Jatin Kumar Agrawal</h1>
+            <p class="hero-role">Computer Science Undergraduate | Aspiring Software Engineer</p>
+            <p class="hero-institution">National Institute of Technology Warangal</p>
+
+            <p class="hero-intro">
+              Building practical full-stack web applications and strengthening algorithmic
+              problem-solving through data structures, algorithms, and competitive programming.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" id="resume-btn" href="#contact">
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a class="button button-secondary" href="#contact">Contact Me</a>
+            </div>
+
+            <p class="resume-notice" id="resume-notice" role="status" aria-live="polite"></p>
+
+            <div class="hero-socials" id="hero-socials" aria-label="Social and coding profiles">
+              <a class="social-link" href="https://github.com/Jatin-A03" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+              </a>
+              <a class="social-link" href="https://leetcode.com/u/A_Jatin/" target="_blank" rel="noopener noreferrer">
+                <span>LeetCode</span>
+              </a>
+              <a class="social-link" href="https://codeforces.com/profile/A_Jatin" target="_blank" rel="noopener noreferrer">
+                <span>Codeforces</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-photo-frame">
+              <picture>
+                <source srcset="./assets/images/profile.webp" type="image/webp" />
+                <img
+                  src="./assets/images/profile.jpg"
+                  alt="Portrait of Jatin Kumar Agrawal"
+                  class="hero-photo"
+                  width="600"
+                  height="800"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+          </div>
         </div>
-        <div class="hero-stats">
-          <article class="stat-card">
-            <strong>250+</strong>
-            <span>Problems Solved</span>
+
+        <div class="hero-metrics" aria-label="Quick overview statistics">
+          <div class="metric-item">
+            <span class="metric-value" id="metric-solved">—</span>
+            <span class="metric-label">Problems Solved (LC + CF)</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value" id="metric-contests">—</span>
+            <span class="metric-label">Contests Attended</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value" id="metric-lc-rating">—</span>
+            <span class="metric-label">Peak LeetCode Rating</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value" id="metric-projects">3</span>
+            <span class="metric-label">Featured Projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── About Section ───────────────────────────────────────────────── -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose reveal" id="about-prose">
+            <p>
+              I'm a B.Tech Computer Science and Engineering undergraduate at the National Institute
+              of Technology Warangal (2025–2029). I enjoy turning real-world problems into clean,
+              maintainable web applications while building a strong foundation in data structures,
+              algorithms, and software engineering fundamentals.
+            </p>
+            <p>
+              Outside coursework, I practice competitive programming regularly on LeetCode and
+              Codeforces, participate in college coding contests, and focus on writing code that is
+              readable, reliable, and easy to extend.
+            </p>
+          </div>
+
+          <aside class="focus-card reveal" aria-label="Core areas of interest">
+            <h3 class="focus-card-title">Areas of Focus</h3>
+            <ul class="focus-list">
+              <li>
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Software Engineering</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Full-Stack Web Development</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Data Structures &amp; Algorithms</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Competitive Programming</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span>Building Practical Applications</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Education Section ───────────────────────────────────────────── -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-description">
+            My formal education across secondary, senior secondary, and undergraduate studies.
+          </p>
+        </div>
+
+        <div class="timeline" id="education-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ── Technical Skills Section ────────────────────────────────────── -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Skills</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-description">
+            Languages, technologies, tools, and core CS concepts I actively work with.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── Projects Section ────────────────────────────────────────────── -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Projects</span>
+          <h2 class="section-title">Selected Work</h2>
+          <p class="section-description">
+            Practical applications built to strengthen full-stack development and problem-solving skills.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── Competitive Programming Section ─────────────────────────────── -->
+    <section class="section section-alt" id="coding-profiles">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Coding Profiles</span>
+          <h2 class="section-title">Competitive Programming</h2>
+          <p class="section-description">
+            Live statistics automatically synced every 12 hours via GitHub Actions.
+          </p>
+        </div>
+
+        <div class="platforms-stack">
+          <!-- LeetCode Card -->
+          <article class="platform-card reveal" aria-labelledby="leetcode-heading">
+            <div class="platform-header">
+              <div>
+                <p class="platform-kicker">LeetCode</p>
+                <h3 class="platform-title" id="leetcode-heading">Algorithmic Problem Solving</h3>
+                <p class="platform-handle" id="leetcode-handle">@A_Jatin</p>
+              </div>
+              <a
+                class="button button-secondary"
+                id="leetcode-profile"
+                href="https://leetcode.com/u/A_Jatin/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>View Profile</span>
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            </div>
+
+            <div class="stats-row">
+              <div class="stat-tile">
+                <p class="stat-tile-label">Problems Solved</p>
+                <p class="stat-tile-value" id="leetcode-total">…</p>
+                <p class="stat-tile-sub">Accepted across difficulties</p>
+              </div>
+              <div class="stat-tile">
+                <p class="stat-tile-label">Contests Attended</p>
+                <p class="stat-tile-value" id="leetcode-contests">…</p>
+                <p class="stat-tile-sub">Rated LeetCode contests</p>
+              </div>
+              <div class="stat-tile">
+                <p class="stat-tile-label">Highest Rating</p>
+                <p class="stat-tile-value" id="leetcode-rating">…</p>
+                <p class="stat-tile-sub" id="leetcode-ranking">Loading ranking…</p>
+              </div>
+            </div>
+
+            <div class="difficulty-block">
+              <div class="difficulty-header">
+                <h4 class="sub-heading">Difficulty Breakdown</h4>
+                <div class="difficulty-legend">
+                  <span class="legend-item">
+                    <span class="legend-dot easy" aria-hidden="true"></span>
+                    <span id="leetcode-easy">Easy —</span>
+                  </span>
+                  <span class="legend-item">
+                    <span class="legend-dot medium" aria-hidden="true"></span>
+                    <span id="leetcode-medium">Medium —</span>
+                  </span>
+                  <span class="legend-item">
+                    <span class="legend-dot hard" aria-hidden="true"></span>
+                    <span id="leetcode-hard">Hard —</span>
+                  </span>
+                </div>
+              </div>
+              <div class="difficulty-bar" id="leetcode-difficulty-bar" role="img" aria-label="Difficulty breakdown">
+                <div class="difficulty-segment easy" id="seg-easy" style="width: 0%"></div>
+                <div class="difficulty-segment medium" id="seg-medium" style="width: 0%"></div>
+                <div class="difficulty-segment hard" id="seg-hard" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="platform-split" style="grid-template-columns: 1fr;">
+              <div class="sub-panel">
+                <h4 class="sub-heading">Top Topics</h4>
+                <ul class="topic-chips" id="leetcode-topics" aria-live="polite">
+                  <li class="stats-empty">Loading topics…</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="platform-footer">
+              <span>Source: LeetCode GraphQL via GitHub Actions</span>
+              <span id="leetcode-updated" aria-live="polite"></span>
+            </div>
           </article>
-          <article class="stat-card">
-            <strong>1</strong>
-            <span>Projects</span>
-          </article>
-          <article class="stat-card">
-            <strong>Open</strong>
-            <span>To Internships</span>
-          </article>
-        </div>
-      </div>
-      <div class="hero-photo-wrap">
-        <img src="PHOTO.JPG" alt="Jatin Kumar Agrawal" class="hero-photo" />
-      </div>
-    </div>
-  </section>
 
-  <!-- ── ABOUT ──────────────────────────────────── -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-label">About</div>
-      <h2>About Me</h2>
-      <p class="about-body">
-        I'm currently pursuing B.Tech in Computer Science at NIT Warangal. I enjoy solving challenging DSA problems and building full-stack web applications. My goal is to become a software engineer capable of building scalable products while continuously learning new technologies.
-      </p>
-
-      <div class="about-highlights">
-          <div class="highlight-card">
-            <div class="highlight-header">
-              <h4>Education</h4>
+          <!-- Codeforces Card -->
+          <article class="platform-card reveal" aria-labelledby="codeforces-heading">
+            <div class="platform-header">
+              <div>
+                <p class="platform-kicker">Codeforces</p>
+                <h3 class="platform-title" id="codeforces-heading">Competitive Contests</h3>
+                <p class="platform-handle" id="codeforces-handle">@A_Jatin</p>
+              </div>
+              <a
+                class="button button-secondary"
+                id="codeforces-profile"
+                href="https://codeforces.com/profile/A_Jatin"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>View Profile</span>
+                <svg viewBox="0 0 24 24" class="icon icon-sm" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
             </div>
-            <div class="highlight-content">
-              <p>B.Tech CSE</p>
-              <p>NIT Warangal</p>
+
+            <div class="stats-row">
+              <div class="stat-tile">
+                <p class="stat-tile-label">Current Rating</p>
+                <p class="stat-tile-value" id="codeforces-rating">…</p>
+                <p class="stat-tile-sub" id="codeforces-rank">Loading rank…</p>
+              </div>
+              <div class="stat-tile">
+                <p class="stat-tile-label">Problems Solved</p>
+                <p class="stat-tile-value" id="codeforces-solved">…</p>
+                <p class="stat-tile-sub" id="codeforces-submissions">Loading submissions…</p>
+              </div>
+              <div class="stat-tile">
+                <p class="stat-tile-label">Contests Attended</p>
+                <p class="stat-tile-value" id="codeforces-contests">…</p>
+                <p class="stat-tile-sub" id="codeforces-best-rank">Loading best rank…</p>
+              </div>
             </div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-header">
-              <h4>Interests</h4>
+
+            <div class="platform-split">
+              <div class="sub-panel">
+                <h4 class="sub-heading">Performance Summary</h4>
+                <dl class="kv-grid" aria-live="polite">
+                  <div>
+                    <dt>Max rating</dt>
+                    <dd id="codeforces-max-rating">—</dd>
+                  </div>
+                  <div>
+                    <dt>Avg contest rank</dt>
+                    <dd id="codeforces-average-rank">—</dd>
+                  </div>
+                  <div>
+                    <dt>Latest change</dt>
+                    <dd id="codeforces-rating-change">—</dd>
+                  </div>
+                  <div>
+                    <dt>Active days</dt>
+                    <dd id="codeforces-active-days">—</dd>
+                  </div>
+                  <div>
+                    <dt>Current streak</dt>
+                    <dd id="codeforces-current-streak">—</dd>
+                  </div>
+                  <div>
+                    <dt>Longest streak</dt>
+                    <dd id="codeforces-longest-streak">—</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="sub-panel">
+                <h4 class="sub-heading">Problems Solved by Rating</h4>
+                <ul class="rating-bars" id="codeforces-solved-by-rating" aria-live="polite">
+                  <li class="stats-empty">Loading distribution…</li>
+                </ul>
+              </div>
             </div>
-            <div class="highlight-content">
-              <p>Full Stack Development</p>
-              <p>DSA & Algorithms</p>
+
+            <div class="platform-split">
+              <div class="sub-panel">
+                <h4 class="sub-heading">Top Tags</h4>
+                <ul class="topic-chips" id="codeforces-tags" aria-live="polite">
+                  <li class="stats-empty">Loading tags…</li>
+                </ul>
+              </div>
+
+              <div class="sub-panel" id="codeforces-contest-wrap">
+                <h4 class="sub-heading">Recent Contests</h4>
+                <ul class="contest-list" id="codeforces-contest-history" aria-live="polite"></ul>
+              </div>
             </div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-header">
-              <h4>Learning</h4>
+
+            <div class="platform-footer">
+              <span>Source: Codeforces API via GitHub Actions</span>
+              <span id="codeforces-updated" aria-live="polite"></span>
             </div>
-            <div class="highlight-content">
-              <p>React</p>
-              <p>Node.js & Backend</p>
-            </div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-header">
-              <h4>Goal</h4>
-            </div>
-            <div class="highlight-content">
-              <p>Become a Software Engineer</p>
-              <p>Build scalable products</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── EDUCATION TIMELINE ─────────────────────── -->
-  <section class="section section-alt" id="timeline">
-    <div class="container">
-      <div class="section-label">Journey</div>
-      <h2>Education Timeline</h2>
-      <p class="section-sub">My path through B.Tech</p>
-
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-year">2025</div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <p>Joined NIT Warangal</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year"></div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <p>Learning Web Development</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year"></div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <p>Started Competitive Programming</p>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-year">2029</div>
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <p>Graduation</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── EXPERIENCE ─────────────────────────────── -->
-  <section class="section" id="experience">
-    <div class="container">
-      <div class="section-label">Career</div>
-      <h2>Experience</h2>
-      
-      <div class="experience-content">
-        <p class="experience-main">Currently seeking internship opportunities.</p>
-        <p class="experience-sub">Meanwhile I'm building projects and improving my DSA skills through competitive programming.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── SKILLS ─────────────────────────────────── -->
-  <section class="section" id="skills">
-    <div class="container">
-      <div class="section-label">Skills</div>
-      <h2>What I Know</h2>
-      <p class="section-sub">Technologies and tools I work with.</p>
-
-      <div class="skill-categories">
-        <div class="skill-category">
-          <div class="skill-cat-header">
-            <span class="cat-icon">⌨️</span>
-            <h3>Languages</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="tag"><i class="fa-solid fa-c tag-icon" aria-hidden="true"></i>C</span>
-            <span class="tag"><i class="fa-brands fa-python tag-icon" aria-hidden="true"></i>Python</span>
-            <span class="tag"><i class="fa-brands fa-js tag-icon" aria-hidden="true"></i>JavaScript</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <div class="skill-cat-header">
-            <span class="cat-icon">🌐</span>
-            <h3>Web &amp; Tech Stack</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="tag"><i class="fa-brands fa-html5 tag-icon" aria-hidden="true"></i>HTML5</span>
-            <span class="tag"><i class="fa-brands fa-css3-alt tag-icon" aria-hidden="true"></i>CSS3</span>
-            <span class="tag"><i class="fa-solid fa-mobile-screen-button tag-icon" aria-hidden="true"></i>Responsive Design</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <div class="skill-cat-header">
-            <span class="cat-icon">🛠️</span>
-            <h3>Tools &amp; Platforms</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="tag"><i class="fa-brands fa-git-alt tag-icon" aria-hidden="true"></i>Git</span>
-            <span class="tag"><i class="fa-brands fa-github tag-icon" aria-hidden="true"></i>GitHub</span>
-            <span class="tag"><i class="fa-solid fa-code tag-icon" aria-hidden="true"></i>VS Code</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <div class="skill-cat-header">
-            <span class="cat-icon">🧠</span>
-            <h3>CS Fundamentals</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="tag"><i class="fa-solid fa-diagram-project tag-icon" aria-hidden="true"></i>Data Structures</span>
-            <span class="tag"><i class="fa-solid fa-code-branch tag-icon" aria-hidden="true"></i>Algorithms</span>
-            <span class="tag"><i class="fa-solid fa-puzzle-piece tag-icon" aria-hidden="true"></i>Problem Solving</span>
-            <span class="tag"><i class="fa-solid fa-cubes tag-icon" aria-hidden="true"></i>OOP Concepts</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <div class="skill-cat-header">
-            <span class="cat-icon">📚</span>
-            <h3>Learning Now</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="tag"><i class="fa-brands fa-java tag-icon" aria-hidden="true"></i>Java</span>
-            <span class="tag"><i class="fa-brands fa-r-project tag-icon" aria-hidden="true"></i>R Language</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── COMPETITIVE PROGRAMMING ────────────────── -->
-  <section class="section" id="competitive">
-    <div class="container">
-      <div class="section-label">Achievements</div>
-      <h2>Competitive Programming</h2>
-      <p class="section-sub">Actively solving problems and competing.</p>
-
-      <div class="achievement-grid">
-        <article class="achievement-card">
-          <div class="achievement-icon">💻</div>
-          <h3>LeetCode Problems</h3>
-          <p class="achievement-stat" id="leetcode-total">Loading</p>
-          <p class="achievement-desc">Problems solved on LeetCode</p>
-          <p class="leetcode-difficulty" id="leetcode-difficulty" aria-live="polite"></p>
-          <a class="profile-link" id="leetcode-profile" href="https://leetcode.com/" target="_blank" rel="noopener noreferrer">View profile</a>
-        </article>
-
-        <article class="achievement-card">
-          <div class="achievement-icon">🏆</div>
-          <h3>Contests Given</h3>
-          <p class="achievement-stat" id="leetcode-contests">—</p>
-          <p class="achievement-desc">LeetCode contests attended</p>
-        </article>
-
-        <article class="achievement-card">
-          <div class="achievement-icon">📈</div>
-          <h3>Highest Rating</h3>
-          <p class="achievement-stat" id="leetcode-rating">—</p>
-          <p class="achievement-desc" id="leetcode-ranking">Global ranking unavailable</p>
-        </article>
-      </div>
-      <div class="leetcode-topics-wrap">
-        <h3>Top Topics</h3>
-        <ul class="leetcode-topics" id="leetcode-topics" aria-live="polite">
-          <li>Topic stats will appear after the first update.</li>
-        </ul>
-      </div>
-      <p class="leetcode-updated" id="leetcode-updated" aria-live="polite"></p>
-
-      <div class="codeforces-panel">
-        <div class="section-label">Codeforces</div>
-        <h3 class="platform-heading">Competitive programming profile</h3>
-        <div class="achievement-grid codeforces-grid">
-          <article class="achievement-card">
-            <div class="achievement-icon">🏅</div>
-            <h3>Current Rating</h3>
-            <p class="achievement-stat" id="codeforces-rating">—</p>
-            <p class="achievement-desc" id="codeforces-rank">Rank unavailable</p>
-          </article>
-          <article class="achievement-card">
-            <div class="achievement-icon">🧩</div>
-            <h3>Problems Solved</h3>
-            <p class="achievement-stat" id="codeforces-solved">—</p>
-            <p class="achievement-desc" id="codeforces-submissions">Accepted submissions unavailable</p>
-          </article>
-          <article class="achievement-card">
-            <div class="achievement-icon">🏆</div>
-            <h3>Contests Given</h3>
-            <p class="achievement-stat" id="codeforces-contests">—</p>
-            <p class="achievement-desc" id="codeforces-best-rank">Best rank unavailable</p>
           </article>
         </div>
-        <div class="codeforces-details">
-          <div>
-            <h4>Performance</h4>
-            <dl class="codeforces-performance" id="codeforces-performance" aria-live="polite">
-              <div><dt>Max rating</dt><dd id="codeforces-max-rating">—</dd></div>
-              <div><dt>Average contest rank</dt><dd id="codeforces-average-rank">—</dd></div>
-              <div><dt>Latest rating change</dt><dd id="codeforces-rating-change">—</dd></div>
-              <div><dt>Active days</dt><dd id="codeforces-active-days">—</dd></div>
-              <div><dt>Current streak</dt><dd id="codeforces-current-streak">—</dd></div>
-              <div><dt>Longest streak</dt><dd id="codeforces-longest-streak">—</dd></div>
-            </dl>
-          </div>
-          <div>
-            <h4>Top Tags</h4>
-            <ul class="codeforces-list" id="codeforces-tags"><li>Loading...</li></ul>
-          </div>
-        </div>
-        <div class="codeforces-rating-wrap">
-          <h4>Problems solved by rating</h4>
-          <ul class="codeforces-rating-list" id="codeforces-solved-by-rating" aria-live="polite">
-            <li>Loading rating distribution...</li>
-          </ul>
-        </div>
-        <a class="profile-link" id="codeforces-profile" href="https://codeforces.com/profile/A_Jatin" target="_blank" rel="noopener noreferrer">View Codeforces profile</a>
-        <p class="leetcode-updated" id="codeforces-updated" aria-live="polite"></p>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <!-- ── Achievements Section ────────────────────────────────────────── -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Achievements</span>
+          <h2 class="section-title">Highlights &amp; Activities</h2>
+          <p class="section-description">
+            Consistent effort across competitions, online contests, and extracurricular activities.
+          </p>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── Contact Section ─────────────────────────────────────────────── -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-description">
+            Interested in internship opportunities, collaboration, or discussing a project? Feel free to reach out.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <div class="contact-details-list" id="contact-details-list"></div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <form class="contact-form" id="contact-form">
+              <input type="hidden" name="access_key" value="05a1e4fd-fd1b-4615-bb25-1a87346b8684" />
+              <input type="hidden" name="subject" value="New message from Portfolio Contact Form" />
+              <!-- Honeypot spam protection -->
+              <input type="checkbox" name="botcheck" style="display: none" tabindex="-1" autocomplete="off" />
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">Name</label>
+                  <input id="contact-name" type="text" name="name" placeholder="Your name" required autocomplete="name" />
+                </div>
+                <div class="form-field">
+                  <label for="contact-email">Email</label>
+                  <input id="contact-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="button button-primary" id="submit-btn">Send Message</button>
+                <a href="./contact.html" class="project-link project-link-muted">Open standalone contact page</a>
+              </div>
+
+              <div class="contact-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Footer ──────────────────────────────────────────────────────── -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Thanks for visiting!</p>
-      <p class="last-edited" id="last-edited"></p>
+      <p>&copy; <span id="footer-year">2026</span> Jatin Kumar Agrawal</p>
+      <div class="footer-links" id="footer-links"></div>
     </div>
   </footer>
-
 </body>
 </html>
