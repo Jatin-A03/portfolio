@@ -23,7 +23,7 @@ export const profile = {
    * './assets/documents/resume.pdf'
    * Leave empty ('') while no resume file is uploaded so the button shows a friendly notice.
    */
-  resumeUrl: '',
+  resumeUrl: './assets/documents/resume.pdf',
 
   social: {
     github: 'https://github.com/Jatin-A03',
