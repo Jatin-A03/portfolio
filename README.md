@@ -10,7 +10,6 @@ This is a lightweight, framework-free portfolio built to be fast, responsive, ac
 
 Key features:
 - Responsive single-page portfolio (`index.html`) with sticky navigation and mobile drawer menu.
-- Dedicated standalone contact page (`contact.html`).
 - Automated **LeetCode** and **Codeforces** statistics synced every 12 hours via GitHub Actions.
 - Working contact form powered by **Web3Forms** (with spam honeypot protection) plus one-click email copy.
 - Optimized WebP/JPEG portrait image, inline SVG icons (no external icon library needed), SEO & Open Graph metadata, keyboard accessibility, and reduced-motion support.
@@ -29,7 +28,6 @@ Key features:
 ```text
 portfolio/
 ├── index.html                        # Main portfolio page
-├── contact.html                      # Standalone contact page
 ├── CNAME                             # Custom domain for GitHub Pages
 ├── README.md                         # Project documentation
 │
@@ -77,7 +75,7 @@ portfolio/
 
 ## How the Website Works
 
-1. `index.html` and `contact.html` load the three CSS files in order (`main.css`, `components.css`, `responsive.css`).
+1. `index.html` loads the three CSS files in order (`main.css`, `components.css`, `responsive.css`).
 2. `js/main.js` loads as an ES module (`<script type="module">`).
 3. It imports your editable data from `data/profile.js`, `data/skills.js`, `data/projects.js`, and `data/achievements.js`.
 4. Helper functions in `js/components/renderers.js` build the DOM cards cleanly using `document.createElement` and `textContent`.
