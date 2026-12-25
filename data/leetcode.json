@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T18:43:20.031Z",
+  "updatedAt": "2026-12-25T05:57:41.567Z",
   "username": "A_Jatin",
   "ranking": 380223,
   "contestsGiven": 27,
   "highestRating": 1483.984,
-  "totalSolved": 373,
+  "totalSolved": 374,
   "difficulty": {
     "easy": 204,
-    "medium": 162,
+    "medium": 163,
     "hard": 7
   },
   "topics": [
@@ -21,7 +21,7 @@
     },
     {
       "name": "Math",
-      "solved": 67
+      "solved": 68
     },
     {
       "name": "Hash Table",
