@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T06:27:31.780Z",
+  "updatedAt": "2026-12-28T22:26:30.948Z",
   "username": "A_Jatin",
-  "ranking": 379164,
+  "ranking": 371256,
   "contestsGiven": 27,
   "highestRating": 1483.984,
-  "totalSolved": 379,
+  "totalSolved": 380,
   "difficulty": {
     "easy": 206,
-    "medium": 166,
+    "medium": 167,
     "hard": 7
   },
   "topics": [
     {
       "name": "Array",
-      "solved": 199
+      "solved": 200
     },
     {
       "name": "String",
