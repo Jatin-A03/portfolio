@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T07:38:29.836Z",
+  "updatedAt": "2026-12-29T20:26:19.420Z",
   "handle": "A_Jatin",
   "rating": 652,
   "maxRating": 652,
   "rank": "newbie",
   "maxRank": "newbie",
   "contestsGiven": 2,
-  "problemsSolved": 52,
-  "acceptedSubmissions": 53,
-  "acceptanceRate": 59.55,
+  "problemsSolved": 53,
+  "acceptedSubmissions": 54,
+  "acceptanceRate": 59.34,
   "bestContestRank": 7781,
   "averageContestRank": 7836,
   "ratingChange": 258,
@@ -31,7 +31,7 @@
     }
   ],
   "solvedByRating": {
-    "800": 33,
+    "800": 34,
     "900": 11,
     "1000": 7,
     "1200": 1
@@ -43,7 +43,7 @@
     },
     {
       "name": "greedy",
-      "solved": 21
+      "solved": 22
     },
     {
       "name": "constructive algorithms",
@@ -55,7 +55,7 @@
     },
     {
       "name": "brute force",
-      "solved": 10
+      "solved": 11
     },
     {
       "name": "strings",
@@ -63,7 +63,7 @@
     },
     {
       "name": "sortings",
-      "solved": 5
+      "solved": 6
     },
     {
       "name": "number theory",
@@ -78,8 +78,8 @@
       "solved": 3
     }
   ],
-  "activeDays": 20,
-  "currentStreak": 0,
+  "activeDays": 21,
+  "currentStreak": 1,
   "longestStreak": 4,
   "profileUrl": "https://codeforces.com/profile/A_Jatin"
 }
