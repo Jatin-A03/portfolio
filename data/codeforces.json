@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:26:19.420Z",
+  "updatedAt": "2026-12-31T07:16:16.880Z",
   "handle": "A_Jatin",
   "rating": 652,
   "maxRating": 652,
@@ -79,7 +79,7 @@
     }
   ],
   "activeDays": 21,
-  "currentStreak": 1,
+  "currentStreak": 0,
   "longestStreak": 4,
   "profileUrl": "https://codeforces.com/profile/A_Jatin"
 }
